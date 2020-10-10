@@ -13,15 +13,14 @@ Screens should be clearly designed, with no unnecessary elements making it diffi
 * Input field
 * Lost Account ID recovery link
 * Account creation link
-* 
+* Form Send Button "Next"
 
-Dodatkowo mniej ważne funkcje:
-język - menu rozwijane
-linki - pomoc, prywatność, warunki
+2) Password input screen - containing:
+* Heading with Google Logo, Screen Title "Hi <User Name>", User ID - link to additional settings
+* Input field type "password"
+* Password recovery link
+* Form Send Button "Next"
 
-2) ekran podawania hasła
-- Nagłówek ( logo, powitanie, ID logującego się usera - jednoczenie link do opcji logowania )
-- pole input typu "password"
-- link odzyskiwania hasla
-- Buton wyraźnie oddzielającego się koloru - dalej
-stopka taka jak poprzednio.
+Login form footer - visible on both screens below login form  - containing:
+* Language selector - drop-down menu
+* Links to: Help page, Privacy info, Terms
