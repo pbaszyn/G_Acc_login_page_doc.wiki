@@ -1,14 +1,19 @@
-sfs
+## Introduction
 
-- prosty design
+This document shows technical description of login process screens.
 
-dwa podstawowe ekrany:
-1) podaj ID
-- Nagłówek (Logo Google, tyttuł ekranu "Zaloguj się", krótki opis "Użyj Konta Google" )
-- Pole typu input do podania ID usera
-- link odzyskiwania zapomnianego ID
-- link tworzenia konta
-- Buton wyraźnie oddzielającego się koloru - dalej
+## Description
+
+Screens should be clearly designed, with no unnecessary elements making it difficult to understand the content.
+
+### Two primary screens:
+
+1) ID input screen - containing:
+* Heading with Google Logo, Screen Title "Sing in", Short description "Use your Google Account"
+* Input field
+* Lost Account ID recovery link
+* Account creation link
+* 
 
 Dodatkowo mniej ważne funkcje:
 język - menu rozwijane
